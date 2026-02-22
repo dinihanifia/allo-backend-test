@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "name": "frankfurter",
+      "type": "com.allobank.finance.config.FrankfurterProperties",
+      "sourceType": "com.allobank.finance.config.FrankfurterProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "frankfurter.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.allobank.finance.config.FrankfurterProperties"
+    },
+    {
+      "name": "frankfurter.timeout-ms",
+      "type": "java.lang.Long",
+      "sourceType": "com.allobank.finance.config.FrankfurterProperties"
+    }
+  ],
+  "hints": []
+}
